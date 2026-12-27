@@ -1,0 +1,14 @@
+autoload -Uz compinit && compinit
+HISTSIZE=50000
+SAVEHIST=50000
+setopt SHARE_HISTORY
+setopt HIST_IGNORE_ALL_DUPS
+
+# Chezmoi aliases
+alias ch='chezmoi'
+alias che='chezmoi edit'
+alias chd='chezmoi diff'
+alias chp='chezmoi push'
+alias cheap='chezmoi edit --apply'
+alias cha='chezmoi apply'
+alias chcd='chezmoi cd'
