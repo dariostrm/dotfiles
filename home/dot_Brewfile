@@ -1,0 +1,5 @@
+brew "chezmoi"
+brew "gh"
+
+cask "claude"
+cask "firefox"
