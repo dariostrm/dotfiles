@@ -1,5 +1,6 @@
 brew "chezmoi"
 brew "gh"
+brew "dockutil"
 
 cask "claude"
 cask "firefox"

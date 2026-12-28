@@ -1,0 +1,23 @@
+{{ if eq .chezmoi.os "darwin" -}}
+#!/bin/bash
+set -euo pipefail
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+dockutil --no-restart --remove all
+
+list=(
+	"/Applications/Firefox.app"
+	"/System/Applications/Utilities/Terminal.app"
+	"/Applications/Claude.app"
+	"/Applications/Parallels Desktop.app"
+	"/System/Applications/System Settings.app"
+)
+
+for app in "${list[@]}"
+do
+	dockutil --no-restart --add "$app"
+done
+
+killall Dock
+
+{{ end -}}
