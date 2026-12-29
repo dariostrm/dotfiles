@@ -1,0 +1,8 @@
+{{ if eq .chezmoi.os "darwin" -}}
+#!/bin/bash
+set -eou pipefail
+
+# Parallels 27.1 gets stuck on a hidden permissions wizard at first launch
+defaults write "com.parallels.Parallels Desktop" CoveringPermissionsWizardPassed -bool true
+
+{{ end -}}
