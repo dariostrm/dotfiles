@@ -3,7 +3,7 @@ local config = wezterm.config_builder()
 
 config = {
 	font = wezterm.font('JetBrainsMono Nerd Font'),
-	font_size = 12,
+	font_size = 14,
 
 	color_scheme = 'catppuccin-mocha',
 
