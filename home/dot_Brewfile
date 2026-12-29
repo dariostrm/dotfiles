@@ -1,7 +1,11 @@
 brew "chezmoi"
 brew "gh"
 brew "dockutil"
+brew "helix"
+brew "zellij"
 
 cask "claude"
 cask "firefox"
+cask "wezterm"
 cask "parallels"
+cask "font-jetbrains-mono-nerd-font"
