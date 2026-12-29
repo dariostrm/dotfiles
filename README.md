@@ -3,7 +3,7 @@
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/dariostrm/dotfiles/HEAD/install.sh)"
 ```
 
-> [!NOTE]
+> [!NOTE]
 > During the installation, you will be asked:
 > for your password (a few times) 
 > to grant the permission to the terminal to set the wallpapers
