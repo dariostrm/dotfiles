@@ -2,16 +2,17 @@
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/dariostrm/dotfiles/HEAD/install.sh)"
 ```
-> [!WARNING]
-> Before you run the command, perform these manual steps:
-## macOS
-1. Turn on System Settings -> Privacy & Security -> App Management for Terminal.
 
 > [!NOTE]
 > During the installation, you will be asked:
 > for your password (a few times) 
 > to grant the permission to the terminal to set the wallpapers
 > for your e-mail (for the git config)
+
+> [!WARNING]
+> Before you run the command, perform these manual steps:
+## macOS
+1. Turn on System Settings -> Privacy & Security -> App Management for Terminal.
 
 # Post-installation
 1. Run `gh auth login` to log into GitHub
