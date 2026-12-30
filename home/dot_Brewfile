@@ -5,6 +5,7 @@ brew "helix"
 brew "zellij"
 
 cask "claude"
+cask "obsidian"
 cask "firefox"
 cask "wezterm"
 cask "parallels"
