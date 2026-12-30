@@ -1,0 +1,9 @@
+{
+  "showLineNumber": true,
+  "vimMode": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "fleeting",
+  "attachmentFolderPath": "assets",
+  "promptDelete": false,
+  "deleteUnlinkedAttachments": "always"
+}

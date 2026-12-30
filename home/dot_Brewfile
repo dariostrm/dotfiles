@@ -6,6 +6,7 @@ brew "zellij"
 
 cask "claude"
 cask "obsidian"
+cask "tailscale-app"
 cask "firefox"
 cask "wezterm"
 cask "parallels"

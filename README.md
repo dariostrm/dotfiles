@@ -17,5 +17,6 @@
 
 # Post-installation
 1. Run `gh auth login` to log into GitHub
-2. Sign/Set up the installed apps
+2. Set up LiveSync for Obsidian (optional)
+3. Sign/Set up the installed apps
 
