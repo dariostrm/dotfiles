@@ -12,7 +12,7 @@
 > [!NOTE]
 > During the installation, you will be asked:
 > - for your password (a few times) 
-> - to grant the permission to the terminal to set the wallpapers
+> - to grant various permissions to the installed apps (OmniWM is a big one)
 > - for your e-mail (for the git config)
 
 # Post-installation
