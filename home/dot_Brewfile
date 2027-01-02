@@ -4,6 +4,7 @@ brew "dockutil"
 brew "helix"
 brew "zellij"
 
+cask "omniwm"
 cask "claude"
 cask "obsidian"
 cask "tailscale-app"
