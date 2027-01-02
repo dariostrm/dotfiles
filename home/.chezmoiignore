@@ -2,6 +2,7 @@ notes/.obsidian/plugins/**
 
 {{ if ne .chezmoi.os "darwin" }}
 .zprofile
+.zshrc
 .Brewfile
 .config/omniwm
 {{ end }}

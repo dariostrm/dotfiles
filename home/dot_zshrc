@@ -4,6 +4,10 @@ SAVEHIST=50000
 setopt SHARE_HISTORY
 setopt HIST_IGNORE_ALL_DUPS
 
+#zsh-autosuggestions
+source $(brew --prefix)/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+export ZSH_AUTOSUGGEST_STRATEGY=(history completion)
+
 # Chezmoi aliases
 alias ch='chezmoi'
 alias che='chezmoi edit'
@@ -12,3 +16,6 @@ alias chp='chezmoi push'
 alias cheap='chezmoi edit --apply'
 alias cha='chezmoi apply'
 alias chcd='chezmoi cd'
+
+#zsh-syntax-highlighting
+source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh

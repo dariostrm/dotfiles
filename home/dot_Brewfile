@@ -1,5 +1,7 @@
 brew "chezmoi"
 brew "gh"
+brew "zsh-autosuggestions"
+brew "zsh-syntax-highlighting"
 brew "dockutil"
 brew "helix"
 brew "zellij"
